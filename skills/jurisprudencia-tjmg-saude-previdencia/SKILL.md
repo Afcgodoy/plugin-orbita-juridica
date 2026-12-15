@@ -1,12 +1,12 @@
 ---
 name: jurisprudencia-tjmg-saude-previdencia
-description: "jurisprudência do TJMG em saúde e previdência — 42.264 acórdãos cíveis de 2020 a novembro de 2026, com ementa integral, voto vencido, relator, câmara e o RESULTADO do julgamento, pesquisáveis por texto, órgão, relator, classe, assunto, ano e desfecho. Use SEMPRE que perguntarem como o TJMG ou uma Câmara Cível mineira decide tema de saúde e previdência, pedirem acórdão, ementa, precedente ou jurisprudência de Minas Gerais nessa matéria, citarem número de acórdão do TJMG ou número CNJ, ou quiserem taxa de provimento, jurimetria, estatística de julgamento ou ranking de relator e câmara. Acione para: plano de saúde, negativa de cobertura, fornecimento de medicamento, erro médico, benefício previdenciário, aposentadoria, pensão por morte, auxílio-doença. Acione mesmo sem a palavra “acórdão” ou “TJMG”: se a dúvida for como o Tribunal de Justiça de Minas Gerais decide algo nessa área, responda A PARTIR DESTA BASE, não de memória."
+description: "jurisprudência do TJMG em saúde e previdência — 42.588 acórdãos cíveis de 2020 a novembro de 2026, com ementa integral, voto vencido, relator, câmara e o RESULTADO do julgamento, pesquisáveis por texto, órgão, relator, classe, assunto, ano e desfecho. Use SEMPRE que perguntarem como o TJMG ou uma Câmara Cível mineira decide tema de saúde e previdência, pedirem acórdão, ementa, precedente ou jurisprudência de Minas Gerais nessa matéria, citarem número de acórdão do TJMG ou número CNJ, ou quiserem taxa de provimento, jurimetria, estatística de julgamento ou ranking de relator e câmara. Acione para: plano de saúde, negativa de cobertura, fornecimento de medicamento, erro médico, benefício previdenciário, aposentadoria, pensão por morte, auxílio-doença. Acione mesmo sem a palavra “acórdão” ou “TJMG”: se a dúvida for como o Tribunal de Justiça de Minas Gerais decide algo nessa área, responda A PARTIR DESTA BASE, não de memória."
 ---
 
 # Saúde e Previdência — Jurisprudência Cível do TJMG
 
-Base com **42.264 acórdãos** de saúde e previdência do 2º grau cível do Tribunal de Justiça de Minas Gerais, julgados entre
-01/01/2020 e 10/11/2026, com **ementa integral**, voto vencido, câmara, relator e o resultado do julgamento. Fica na
+Base com **42.588 acórdãos** de saúde e previdência do 2º grau cível do Tribunal de Justiça de Minas Gerais, julgados entre
+01/01/2020 e 01/12/2026, com **ementa integral**, voto vencido, câmara, relator e o resultado do julgamento. Fica na
 base única do TJMG (as nove áreas), atualizada no servidor do Orbita a cada nova carga do tribunal (a coleta do TJMG é
 manual, com CAPTCHA). Responda **a partir desta base**. Cite sempre número do acórdão, número CNJ, câmara, relator e
 data de julgamento — é o que permite ao usuário localizar o original.
@@ -82,7 +82,7 @@ skills próprias (as outras skills de jurisprudência do TJMG, uma por área, e 
 **Só o 2º grau cível.** Não há criminal, 1º grau, Turmas Recursais, decisões
 monocráticas nem súmulas.
 
-**Começa em 2020**, e **2026 é parcial** (até 10/11/2026).
+**Começa em 2020**, e **2026 é parcial** (até 01/12/2026).
 
 **A classificação por área é derivada da ementa**, por regras validadas contra
 60.179 ementas que o próprio TJMG rotulou. Ela erra: 16% do acervo (210 mil acórdãos, sobretudo embargos de declaração e agravos internos cuja ementa só fala do recurso) não recebeu área e está em `orbita-juridica:jurisprudencia-tjmg-residual` — com a ementa (que ali quase sempre só fala do recurso) e o link do inteiro teor. Quando a busca vier vazia onde se esperava resultado, procure lá pelo número do acórdão, câmara ou relator.
@@ -90,9 +90,9 @@ monocráticas nem súmulas.
 **E é resultado do PROCESSO, não daquela decisão.** O rótulo (`dj_resultado`) é o
 do **último** movimento de resultado da linha do tempo do processo, com a data
 desse movimento (`dj_data_resultado`). Em processo de decisão única isso é o
-desfecho dela. Em processo com **mais de uma** decisão — 212.155 processos, 19,7%
+desfecho dela. Em processo com **mais de uma** decisão — 214.860 processos, 19,9%
 do acervo — todas as decisões herdam o mesmo rótulo, que é o da última: o acórdão
-julgado em 2025 aparece com o resultado do julgamento de 2026. São 240.434
+julgado em 2025 aparece com o resultado do julgamento de 2026. São 243.650
 registros nessa situação, e em nenhum deles o campo, por si, distingue uma decisão
 da outra. A ficha permite ver isso:
 

@@ -1,14 +1,14 @@
 ---
 name: jurisprudencia-tjmg-residual
-description: "fecha a cobertura da jurisprudência cível do TJMG: 317.876 acórdãos de 2020 a novembro de 2026 que não receberam área do direito ou cuja ementa só fala do recurso — embargos de declaração e agravos internos —, com a ementa integral. Encontra por palavra na ementa e no assunto, por câmara, relator, classe, assunto CNJ, ano, resultado e número de acórdão ou CNJ, e faz jurimetria desses recortes. Use quando a busca nas skills de área do TJMG vier vazia, quando um número de acórdão do TJMG não for achado nelas, ou para perguntas por metadado (quantos agravos internos a 5ª Câmara julgou em 2025). Para matéria definida, a skill da área responde melhor."
+description: "fecha a cobertura da jurisprudência cível do TJMG: 320.054 acórdãos de 2020 a novembro de 2026 que não receberam área do direito ou cuja ementa só fala do recurso — embargos de declaração e agravos internos —, com a ementa integral. Encontra por palavra na ementa e no assunto, por câmara, relator, classe, assunto CNJ, ano, resultado e número de acórdão ou CNJ, e faz jurimetria desses recortes. Use quando a busca nas skills de área do TJMG vier vazia, quando um número de acórdão do TJMG não for achado nelas, ou para perguntas por metadado (quantos agravos internos a 5ª Câmara julgou em 2025). Para matéria definida, a skill da área responde melhor."
 ---
 
 # Residual — Jurisprudência Cível do TJMG
 
-**317.876 acórdãos** do 2º grau cível do TJMG, em duas fatias: os que **não
+**320.054 acórdãos** do 2º grau cível do TJMG, em duas fatias: os que **não
 receberam área do direito** — o que sobra depois de classificar o acervo por três
 sinais (marcador do próprio tribunal, assunto CNJ do DataJud e regras sobre a
-ementa), mais a herança pelo processo — e **100.893 acórdãos de consumidor cuja
+ementa), mais a herança pelo processo — e **101.453 acórdãos de consumidor cuja
 ementa só fala do recurso** (embargos de declaração, agravos), sem matéria.
 
 Esta skill fecha a cobertura: com ela, **todo acórdão do acervo é alcançável por
@@ -112,7 +112,7 @@ assunto, número do acórdão e CNJ.
 
 ## O que vale para todas as skills desta família
 
-**Só o 2º grau cível**, de 01/01/2020 a 10/11/2026 (2026 parcial). Não há
+**Só o 2º grau cível**, de 01/01/2020 a 01/12/2026 (2026 parcial). Não há
 criminal, 1º grau, Turmas Recursais, monocráticas nem súmulas.
 
 **O resultado é derivado**, dos movimentos do DataJud, não da leitura do
@@ -124,9 +124,9 @@ no inteiro teor.
 **O que "resultado do processo" quer dizer.** O rótulo (`dj_resultado`) é o do
 **último** movimento de resultado da linha do tempo do processo, com a data desse
 movimento (`dj_data_resultado`). Em processo de decisão única é o desfecho dela.
-Em processo com **mais de uma** decisão — 212.155 processos, 19,7% do acervo —
+Em processo com **mais de uma** decisão — 214.860 processos, 19,9% do acervo —
 todas herdam o rótulo da última: o acórdão julgado em 2025 aparece com o
-resultado do julgamento de 2026. São 240.434 registros nessa situação. A ficha
+resultado do julgamento de 2026. São 243.650 registros nessa situação. A ficha
 permite ver isso:
 
 - `dj_post` preenchido -> o processo tem decisão **posterior** nesta base, nessa
